@@ -1,8 +1,0 @@
-Bash syntax validation performed during package preparation
-
-Project-2-Network-Troubleshooting/network_toolkit.sh: PASS 
-Project-1-User-Management/user_manager.sh: PASS 
-Project-5-Boot-and-Logging/boot_logging.sh: PASS 
-Project-3-Backup-Restore/backup_system.sh: PASS 
-Project-3-Backup-Restore/restore_system.sh: PASS 
-Project-4-LVM-Management/lvm_provision_audit.sh: PASS 
